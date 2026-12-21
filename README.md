@@ -5,10 +5,10 @@
 
 <!-- Languages -->
 <img src="https://skillicons.dev/icons?i=c,java,python,js,ts,css" />
-
+<br><br>
 <!-- Frameworks -->
 <img src="https://skillicons.dev/icons?i=nodejs,express,react,flutter,spring,angular" />
-
+<br>
 <!-- Databases -->
 <img src="https://skillicons.dev/icons?i=mysql,postgres" />
 
