@@ -7,7 +7,7 @@
 <img src="https://skillicons.dev/icons?i=c,java,python,js,ts,css" />
 
 <!-- Frameworks -->
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express,react,flutter" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,react,flutter,spring,anguler" />
 
 <!-- Databases -->
 <img src="https://skillicons.dev/icons?i=mysql,postgres" />
